@@ -34,11 +34,10 @@ My responsibilities included explaining programming concepts, demonstrating prac
 
 ## Repository Contents
 
-- `01_Teaching_Materials/` – Consolidated Python teaching notes.
-- `02_Python_Programs/` – Practical Python examples organized by topic.
-- `03_Practice_Exercises/` – Practice questions and exercises.
-- `04_Project_Guidance/` – Project selection and implementation guidance.
-- `05_Demonstration/` – Selected screenshots and demonstration video information.
+- `01_Project_Guidance/` – Project selection and implementation guidance.
+- `02_Teaching_Materials/` – Consolidated Python teaching notes.
+- `03_Python_Programs/` – Practical Python examples organized by topic.
+- `04_Demonstration/` – Selected screenshots and demonstration video information.
 
 ## Project Guidance
 
